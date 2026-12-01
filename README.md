@@ -11,6 +11,7 @@ I learn by building products, turning real-world problems into practical solutio
 | Project | Focus |
 | --- | --- |
 | **CU Bus** | An unofficial campus transport tool for CUHK, exploring bus schedules, estimated arrivals, journey planning, and mobile accessibility. |
+| **元点 (Yuandian)** · Early-stage concept | A desktop AI assistant concept built around a lightweight, floating dot interface for quick access to AI. Currently in product exploration. |
 
 ## Learning in public
 
