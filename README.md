@@ -11,7 +11,6 @@ I learn by building products, turning real-world problems into practical solutio
 | Project | Focus |
 | --- | --- |
 | **CU Bus** | An unofficial campus transport tool for CUHK, exploring bus schedules, estimated arrivals, journey planning, and mobile accessibility. |
-| [**HONGHONG-AI**](https://github.com/JDINx2003/HONGHONG-AI) | An independent AI application experiment built with Python. |
 
 ## Learning in public
 
